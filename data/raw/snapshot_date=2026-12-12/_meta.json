@@ -4,7 +4,7 @@
     "jumbo",
     "olimpica"
   ],
-  "offers": 1954,
+  "offers": 1960,
   "sources": [
     {
       "storeId": "mercadolibre",
@@ -21,7 +21,7 @@
         "url": "https://www.exito.com/sitemap/sitemap.xml",
         "status": 403,
         "botBlocked": true,
-        "checkedAt": "2026-12-12T06:00:35.635Z"
+        "checkedAt": "2026-12-13T04:47:02.399Z"
       }
     },
     {
@@ -33,7 +33,7 @@
         "url": "https://www.carulla.com/sitemap/sitemap.xml",
         "status": 429,
         "botBlocked": true,
-        "checkedAt": "2026-12-12T06:00:35.637Z"
+        "checkedAt": "2026-12-13T04:47:02.401Z"
       }
     },
     {
@@ -85,5 +85,5 @@
       "reason": "Sin API pública: precios simulados."
     }
   ],
-  "ingested_at": "2026-12-12T06:02:03.046450+00:00"
+  "ingested_at": "2026-12-13T04:48:24.514389+00:00"
 }

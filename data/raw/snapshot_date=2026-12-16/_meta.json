@@ -21,7 +21,7 @@
         "url": "https://www.exito.com/sitemap/sitemap.xml",
         "status": 403,
         "botBlocked": true,
-        "checkedAt": "2026-12-16T06:02:57.583Z"
+        "checkedAt": "2026-12-16T21:18:06.827Z"
       }
     },
     {
@@ -33,7 +33,7 @@
         "url": "https://www.carulla.com/sitemap/sitemap.xml",
         "status": 429,
         "botBlocked": true,
-        "checkedAt": "2026-12-16T06:02:57.584Z"
+        "checkedAt": "2026-12-16T21:18:06.828Z"
       }
     },
     {
@@ -85,5 +85,5 @@
       "reason": "Sin API pública: precios simulados."
     }
   ],
-  "ingested_at": "2026-12-16T06:04:20.721441+00:00"
+  "ingested_at": "2026-12-16T21:19:28.764174+00:00"
 }

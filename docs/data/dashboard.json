@@ -397,6 +397,12 @@
    "offers": 1562
   },
   {
+   "store_id": "jumbo",
+   "date": "2026-12-29",
+   "price_index": 102.84,
+   "offers": 1520
+  },
+  {
    "store_id": "olimpica",
    "date": "2026-10-20",
    "price_index": 100.0,
@@ -790,6 +796,12 @@
    "store_id": "olimpica",
    "date": "2026-12-28",
    "price_index": 103.7,
+   "offers": 342
+  },
+  {
+   "store_id": "olimpica",
+   "date": "2026-12-29",
+   "price_index": 94.68,
    "offers": 342
   }
  ],
@@ -1323,6 +1335,14 @@
    "avg_discount_pct": 0.58
   },
   {
+   "store_id": "jumbo",
+   "category": "aseo-hogar",
+   "date": "2026-12-29",
+   "price_index": 102.85,
+   "offers": 235,
+   "avg_discount_pct": 0.67
+  },
+  {
    "store_id": "olimpica",
    "category": "aseo-hogar",
    "date": "2026-10-20",
@@ -1849,6 +1869,14 @@
    "price_index": 104.35,
    "offers": 29,
    "avg_discount_pct": 3.1
+  },
+  {
+   "store_id": "olimpica",
+   "category": "aseo-hogar",
+   "date": "2026-12-29",
+   "price_index": 99.25,
+   "offers": 29,
+   "avg_discount_pct": 6.38
   },
   {
    "store_id": "jumbo",
@@ -2379,6 +2407,14 @@
    "avg_discount_pct": 1.22
   },
   {
+   "store_id": "jumbo",
+   "category": "bebe",
+   "date": "2026-12-29",
+   "price_index": 100.78,
+   "offers": 57,
+   "avg_discount_pct": 1.86
+  },
+  {
    "store_id": "olimpica",
    "category": "bebe",
    "date": "2026-10-20",
@@ -2720,7 +2756,7 @@
    "date": "2026-12-02",
    "price_index": 104.51,
    "offers": 16,
-   "avg_discount_pct": 8.17
+   "avg_discount_pct": 8.16
   },
   {
    "store_id": "olimpica",
@@ -2736,7 +2772,7 @@
    "date": "2026-12-04",
    "price_index": 106.59,
    "offers": 16,
-   "avg_discount_pct": 8.16
+   "avg_discount_pct": 8.17
   },
   {
    "store_id": "olimpica",
@@ -2905,6 +2941,14 @@
    "price_index": 108.68,
    "offers": 16,
    "avg_discount_pct": 6.6
+  },
+  {
+   "store_id": "olimpica",
+   "category": "bebe",
+   "date": "2026-12-29",
+   "price_index": 99.2,
+   "offers": 16,
+   "avg_discount_pct": 14.1
   },
   {
    "store_id": "jumbo",
@@ -3435,6 +3479,14 @@
    "avg_discount_pct": 0.38
   },
   {
+   "store_id": "jumbo",
+   "category": "bebidas",
+   "date": "2026-12-29",
+   "price_index": 109.26,
+   "offers": 174,
+   "avg_discount_pct": 0.8
+  },
+  {
    "store_id": "olimpica",
    "category": "bebidas",
    "date": "2026-10-20",
@@ -3963,6 +4015,14 @@
    "avg_discount_pct": 0.91
   },
   {
+   "store_id": "olimpica",
+   "category": "bebidas",
+   "date": "2026-12-29",
+   "price_index": 91.87,
+   "offers": 49,
+   "avg_discount_pct": 12.96
+  },
+  {
    "store_id": "jumbo",
    "category": "belleza",
    "date": "2026-10-20",
@@ -4488,6 +4548,14 @@
    "date": "2026-12-28",
    "price_index": 102.77,
    "offers": 19,
+   "avg_discount_pct": 0.0
+  },
+  {
+   "store_id": "jumbo",
+   "category": "belleza",
+   "date": "2026-12-29",
+   "price_index": 103.2,
+   "offers": 10,
    "avg_discount_pct": 0.0
   },
   {
@@ -5019,6 +5087,14 @@
    "avg_discount_pct": 0.0
   },
   {
+   "store_id": "olimpica",
+   "category": "belleza",
+   "date": "2026-12-29",
+   "price_index": 114.29,
+   "offers": 6,
+   "avg_discount_pct": 5.0
+  },
+  {
    "store_id": "jumbo",
    "category": "cuidado-personal",
    "date": "2026-10-20",
@@ -5544,6 +5620,14 @@
    "date": "2026-12-28",
    "price_index": 101.92,
    "offers": 120,
+   "avg_discount_pct": 0.3
+  },
+  {
+   "store_id": "jumbo",
+   "category": "cuidado-personal",
+   "date": "2026-12-29",
+   "price_index": 100.94,
+   "offers": 165,
    "avg_discount_pct": 0.3
   },
   {
@@ -6075,6 +6159,14 @@
    "avg_discount_pct": 1.62
   },
   {
+   "store_id": "olimpica",
+   "category": "cuidado-personal",
+   "date": "2026-12-29",
+   "price_index": 98.1,
+   "offers": 37,
+   "avg_discount_pct": 10.68
+  },
+  {
    "store_id": "jumbo",
    "category": "despensa",
    "date": "2026-10-20",
@@ -6601,6 +6693,14 @@
    "price_index": 101.24,
    "offers": 648,
    "avg_discount_pct": 0.11
+  },
+  {
+   "store_id": "jumbo",
+   "category": "despensa",
+   "date": "2026-12-29",
+   "price_index": 100.55,
+   "offers": 604,
+   "avg_discount_pct": 0.76
   },
   {
    "store_id": "olimpica",
@@ -7131,6 +7231,14 @@
    "avg_discount_pct": 3.81
   },
   {
+   "store_id": "olimpica",
+   "category": "despensa",
+   "date": "2026-12-29",
+   "price_index": 93.45,
+   "offers": 121,
+   "avg_discount_pct": 10.13
+  },
+  {
    "store_id": "jumbo",
    "category": "electrohogar",
    "date": "2026-10-20",
@@ -7646,6 +7754,14 @@
    "store_id": "jumbo",
    "category": "electrohogar",
    "date": "2026-12-28",
+   "price_index": 122.74,
+   "offers": 1,
+   "avg_discount_pct": 40.01
+  },
+  {
+   "store_id": "jumbo",
+   "category": "electrohogar",
+   "date": "2026-12-29",
    "price_index": 122.74,
    "offers": 1,
    "avg_discount_pct": 40.01
@@ -8179,6 +8295,14 @@
    "avg_discount_pct": 52.45
   },
   {
+   "store_id": "olimpica",
+   "category": "electrohogar",
+   "date": "2026-12-29",
+   "price_index": 78.2,
+   "offers": 2,
+   "avg_discount_pct": 52.45
+  },
+  {
    "store_id": "jumbo",
    "category": "hogar",
    "date": "2026-10-20",
@@ -8400,7 +8524,7 @@
    "date": "2026-11-16",
    "price_index": 102.99,
    "offers": 102,
-   "avg_discount_pct": 7.84
+   "avg_discount_pct": 7.85
   },
   {
    "store_id": "jumbo",
@@ -8705,6 +8829,14 @@
    "price_index": 105.94,
    "offers": 57,
    "avg_discount_pct": 13.59
+  },
+  {
+   "store_id": "jumbo",
+   "category": "hogar",
+   "date": "2026-12-29",
+   "price_index": 107.05,
+   "offers": 53,
+   "avg_discount_pct": 11.36
   },
   {
    "store_id": "olimpica",
@@ -9214,6 +9346,14 @@
    "store_id": "olimpica",
    "category": "hogar",
    "date": "2026-12-28",
+   "price_index": 100.0,
+   "offers": 7,
+   "avg_discount_pct": 33.85
+  },
+  {
+   "store_id": "olimpica",
+   "category": "hogar",
+   "date": "2026-12-29",
    "price_index": 100.0,
    "offers": 7,
    "avg_discount_pct": 33.85
@@ -9747,6 +9887,14 @@
    "avg_discount_pct": 0.0
   },
   {
+   "store_id": "jumbo",
+   "category": "lacteos",
+   "date": "2026-12-29",
+   "price_index": 104.89,
+   "offers": 202,
+   "avg_discount_pct": 0.25
+  },
+  {
    "store_id": "olimpica",
    "category": "lacteos",
    "date": "2026-10-20",
@@ -10275,6 +10423,14 @@
    "avg_discount_pct": 1.15
   },
   {
+   "store_id": "olimpica",
+   "category": "lacteos",
+   "date": "2026-12-29",
+   "price_index": 93.93,
+   "offers": 40,
+   "avg_discount_pct": 10.88
+  },
+  {
    "store_id": "jumbo",
    "category": "mascotas",
    "date": "2026-10-20",
@@ -10798,6 +10954,14 @@
    "store_id": "jumbo",
    "category": "mascotas",
    "date": "2026-12-28",
+   "price_index": 102.87,
+   "offers": 7,
+   "avg_discount_pct": 11.43
+  },
+  {
+   "store_id": "jumbo",
+   "category": "mascotas",
+   "date": "2026-12-29",
    "price_index": 102.87,
    "offers": 7,
    "avg_discount_pct": 11.43
@@ -11331,6 +11495,14 @@
    "avg_discount_pct": 0.0
   },
   {
+   "store_id": "olimpica",
+   "category": "mascotas",
+   "date": "2026-12-29",
+   "price_index": 75.0,
+   "offers": 3,
+   "avg_discount_pct": 25.01
+  },
+  {
    "store_id": "jumbo",
    "category": "moda",
    "date": "2026-10-20",
@@ -11859,6 +12031,14 @@
    "avg_discount_pct": 0.0
   },
   {
+   "store_id": "jumbo",
+   "category": "moda",
+   "date": "2026-12-29",
+   "price_index": 105.66,
+   "offers": 12,
+   "avg_discount_pct": 0.0
+  },
+  {
    "store_id": "olimpica",
    "category": "moda",
    "date": "2026-10-20",
@@ -11920,7 +12100,7 @@
    "date": "2026-10-27",
    "price_index": 94.69,
    "offers": 44,
-   "avg_discount_pct": 15.5
+   "avg_discount_pct": 15.49
   },
   {
    "store_id": "olimpica",
@@ -12032,7 +12212,7 @@
    "date": "2026-11-10",
    "price_index": 93.18,
    "offers": 44,
-   "avg_discount_pct": 15.45
+   "avg_discount_pct": 15.44
   },
   {
    "store_id": "olimpica",
@@ -12385,62 +12565,70 @@
    "price_index": 99.91,
    "offers": 32,
    "avg_discount_pct": 8.83
+  },
+  {
+   "store_id": "olimpica",
+   "category": "moda",
+   "date": "2026-12-29",
+   "price_index": 92.22,
+   "offers": 32,
+   "avg_discount_pct": 16.18
   }
  ],
  "category_snapshot": [
   {
    "category": "aseo-hogar",
    "store_id": "jumbo",
-   "offers": 236,
+   "offers": 235,
    "median_price": 19950.0,
-   "avg_discount_pct": 0.58,
-   "discounted": 7
+   "avg_discount_pct": 0.67,
+   "discounted": 8
   },
   {
    "category": "aseo-hogar",
    "store_id": "olimpica",
    "offers": 29,
    "median_price": 9900.0,
-   "avg_discount_pct": 3.1,
-   "discounted": 3
+   "avg_discount_pct": 6.38,
+   "discounted": 6
   },
   {
    "category": "bebe",
    "store_id": "jumbo",
-   "offers": 87,
-   "median_price": 42490.0,
-   "avg_discount_pct": 1.22,
+   "offers": 57,
+   "median_price": 57490.0,
+   "avg_discount_pct": 1.86,
    "discounted": 10
   },
   {
    "category": "bebe",
    "store_id": "olimpica",
    "offers": 16,
-   "median_price": 23245.0,
-   "avg_discount_pct": 6.6,
-   "discounted": 4
+   "median_price": 21145.0,
+   "avg_discount_pct": 14.1,
+   "discounted": 9
   },
   {
    "category": "bebidas",
    "store_id": "jumbo",
-   "offers": 171,
-   "median_price": 7790.0,
-   "avg_discount_pct": 0.38,
-   "discounted": 2
+   "offers": 174,
+   "median_price": 8369.0,
+   "avg_discount_pct": 0.8,
+   "discounted": 7
   },
   {
    "category": "bebidas",
    "store_id": "olimpica",
    "offers": 49,
-   "median_price": 8600.0,
-   "avg_discount_pct": 0.91,
-   "discounted": 1
+   "median_price": 6020.0,
+   "avg_discount_pct": 12.96,
+   "discounted": 21
   },
   {
    "category": "belleza",
    "store_id": "jumbo",
-   "offers": 19,
-   "median_price": 32500.0,
+   "offers": 10,
+   "median_price": 33155.0,
    "avg_discount_pct": 0.0,
    "discounted": 0
   },
@@ -12449,14 +12637,14 @@
    "store_id": "olimpica",
    "offers": 6,
    "median_price": 30100.0,
-   "avg_discount_pct": 0.0,
-   "discounted": 0
+   "avg_discount_pct": 5.0,
+   "discounted": 1
   },
   {
    "category": "cuidado-personal",
    "store_id": "jumbo",
-   "offers": 120,
-   "median_price": 22630.0,
+   "offers": 165,
+   "median_price": 22890.0,
    "avg_discount_pct": 0.3,
    "discounted": 1
   },
@@ -12464,25 +12652,25 @@
    "category": "cuidado-personal",
    "store_id": "olimpica",
    "offers": 37,
-   "median_price": 25450.0,
-   "avg_discount_pct": 1.62,
-   "discounted": 2
+   "median_price": 22000.0,
+   "avg_discount_pct": 10.68,
+   "discounted": 15
   },
   {
    "category": "despensa",
    "store_id": "jumbo",
-   "offers": 648,
-   "median_price": 11990.0,
-   "avg_discount_pct": 0.11,
-   "discounted": 3
+   "offers": 604,
+   "median_price": 12640.0,
+   "avg_discount_pct": 0.76,
+   "discounted": 29
   },
   {
    "category": "despensa",
    "store_id": "olimpica",
-   "offers": 122,
-   "median_price": 7970.0,
-   "avg_discount_pct": 3.81,
-   "discounted": 17
+   "offers": 121,
+   "median_price": 6965.0,
+   "avg_discount_pct": 10.13,
+   "discounted": 57
   },
   {
    "category": "electrohogar",
@@ -12503,10 +12691,10 @@
   {
    "category": "hogar",
    "store_id": "jumbo",
-   "offers": 57,
-   "median_price": 24990.0,
-   "avg_discount_pct": 13.59,
-   "discounted": 23
+   "offers": 53,
+   "median_price": 22900.0,
+   "avg_discount_pct": 11.36,
+   "discounted": 19
   },
   {
    "category": "hogar",
@@ -12519,18 +12707,18 @@
   {
    "category": "lacteos",
    "store_id": "jumbo",
-   "offers": 203,
-   "median_price": 13490.0,
-   "avg_discount_pct": 0.0,
-   "discounted": 0
+   "offers": 202,
+   "median_price": 13290.0,
+   "avg_discount_pct": 0.25,
+   "discounted": 2
   },
   {
    "category": "lacteos",
    "store_id": "olimpica",
-   "offers": 39,
-   "median_price": 14200.0,
-   "avg_discount_pct": 1.15,
-   "discounted": 2
+   "offers": 40,
+   "median_price": 10920.0,
+   "avg_discount_pct": 10.88,
+   "discounted": 22
   },
   {
    "category": "mascotas",
@@ -12544,15 +12732,15 @@
    "category": "mascotas",
    "store_id": "olimpica",
    "offers": 3,
-   "median_price": 5650.0,
-   "avg_discount_pct": 0.0,
-   "discounted": 0
+   "median_price": 4237.0,
+   "avg_discount_pct": 25.01,
+   "discounted": 3
   },
   {
    "category": "moda",
    "store_id": "jumbo",
-   "offers": 13,
-   "median_price": 25290.0,
+   "offers": 12,
+   "median_price": 24740.0,
    "avg_discount_pct": 0.0,
    "discounted": 0
   },
@@ -12560,12 +12748,22 @@
    "category": "moda",
    "store_id": "olimpica",
    "offers": 32,
-   "median_price": 22785.0,
-   "avg_discount_pct": 8.83,
-   "discounted": 9
+   "median_price": 17882.0,
+   "avg_discount_pct": 16.18,
+   "discounted": 17
   }
  ],
  "top_discounts": [
+  {
+   "title": "Sofacama Carvallo Lux Tela Café",
+   "brand": "MUEBLES ONLINE",
+   "store_id": "jumbo",
+   "category": "hogar",
+   "price": 1069900.0,
+   "list_price": 2398000.0,
+   "discount_pct": 55.38,
+   "url": "https://www.jumbocolombia.com/sofacama--carvallo-lux-tela-cafe-20089561/p"
+  },
   {
    "title": "Hervidor de Huevos Eléctrico Tezzio",
    "brand": "Tezzio",
@@ -12575,16 +12773,6 @@
    "list_price": 49900.0,
    "discount_pct": 54.91,
    "url": "https://www.olimpica.com/hervidor-de-huevos-electrico-tezzio-1002352524/p"
-  },
-  {
-   "title": "Sofacama Balmain Tipo Cuero Café",
-   "brand": "MUEBLES ONLINE",
-   "store_id": "jumbo",
-   "category": "hogar",
-   "price": 1519900.0,
-   "list_price": 3178000.0,
-   "discount_pct": 52.17,
-   "url": "https://www.jumbocolombia.com/sofacama--balmain-tipo-cuero-cafe-20089417/p"
   },
   {
    "title": "Sofacama Balmain Tela Café",
@@ -12625,6 +12813,16 @@
    "list_price": 220000.0,
    "discount_pct": 50.0,
    "url": "https://www.olimpica.com/extractor-de-leche-electrico-doble-1002374884/p"
+  },
+  {
+   "title": "Glucometro Digital Portatil Para Control De Azucar",
+   "brand": "GENERICO",
+   "store_id": "jumbo",
+   "category": "cuidado-personal",
+   "price": 93900.0,
+   "list_price": 187800.0,
+   "discount_pct": 50.0,
+   "url": "https://www.jumbocolombia.com/glucometro-digital-portatil-para-control-de-azucar-20142227/p"
   },
   {
    "title": "Hervidor De Huevos Electrico Olla Tipo Gallina Vaporera",
@@ -12747,26 +12945,6 @@
    "url": "https://www.olimpica.com/reloj-casio-deportivo-f-91ws-8df-resistente-al-agua---gris-1002378539/p"
   },
   {
-   "title": "COMBO COLCHON GALAXY 140X190+BASECAMA LINO CAFÉ+ESPALDAR BOSTON LINO CAFÉ+(2) ALMOHADAS+PROTECTOR",
-   "brand": "FANTASIA",
-   "store_id": "jumbo",
-   "category": "hogar",
-   "price": 2018990.0,
-   "list_price": 3808200.0,
-   "discount_pct": 46.98,
-   "url": "https://www.jumbocolombia.com/combo-colchon-galaxy-140x190-basecama-lino-cafe-espaldar-boston-lino-cafe--2--almohadas-protector-damasco-20087485/p"
-  },
-  {
-   "title": "Sofacama Carvallo Tipo Cuero Café",
-   "brand": "MUEBLES ONLINE",
-   "store_id": "jumbo",
-   "category": "hogar",
-   "price": 1279900.0,
-   "list_price": 2358000.0,
-   "discount_pct": 45.72,
-   "url": "https://www.jumbocolombia.com/sofacama--carvallo-tipo-cuero-cafe-20089391/p"
-  },
-  {
    "title": "Bomba De Agua 60w Acuario Peceras o Fuentes De Agua",
    "brand": "Generico",
    "store_id": "olimpica",
@@ -12775,16 +12953,6 @@
    "list_price": 104900.0,
    "discount_pct": 44.8,
    "url": "https://www.olimpica.com/bomba-de-agua-60w-acuario-peceras-o-fuentes-de-agua-1002399659/p"
-  },
-  {
-   "title": "Sofacama Dolce Tipo Cuero Café",
-   "brand": "MUEBLES ONLINE",
-   "store_id": "jumbo",
-   "category": "hogar",
-   "price": 1479900.0,
-   "list_price": 2598000.0,
-   "discount_pct": 43.04,
-   "url": "https://www.jumbocolombia.com/sofacama--dolce-tipo-cuero-cafe-20089579/p"
   },
   {
    "title": "Sofacama Cavalli Tela Café",
@@ -12815,508 +12983,528 @@
    "list_price": 449900.0,
    "discount_pct": 40.01,
    "url": "https://www.jumbocolombia.com/espumador-de-leche-cuisinart-fr-16c-405121/p"
+  },
+  {
+   "title": "Desinfectante Lysol Toallitas Citrus 35 unid.",
+   "brand": "Lysol",
+   "store_id": "olimpica",
+   "category": "aseo-hogar",
+   "price": 12870.0,
+   "list_price": 21450.0,
+   "discount_pct": 40.0,
+   "url": "https://www.olimpica.com/toallitas-lysol-desinfect-citru-x35un/p"
+  },
+  {
+   "title": "Edición Limitada: Limpiapisos Fabuloso Alternativa al Cloro Bosque de Pino 1L",
+   "brand": "Fabuloso",
+   "store_id": "olimpica",
+   "category": "aseo-hogar",
+   "price": 6090.0,
+   "list_price": 10150.0,
+   "discount_pct": 40.0,
+   "url": "https://www.olimpica.com/limpiad-fabuloso-bosque-de-pino-1000-ml/p"
   }
  ],
  "price_changes": [
   {
-   "title": "Camion Dino Café",
+   "title": "Papas Pringles queso x124 g",
    "store_id": "jumbo",
-   "category": "despensa",
-   "prev_date": "2026-12-27",
-   "change_date": "2026-12-28",
-   "prev_price": 44995.0,
-   "new_price": 89990.0,
-   "change_pct": 100.0
-  },
-  {
-   "title": "Crema Dental Niños Colgate Smiles Mi Villano Favorito 75ml",
-   "store_id": "jumbo",
-   "category": "cuidado-personal",
-   "prev_date": "2026-12-27",
-   "change_date": "2026-12-28",
-   "prev_price": 12313.0,
-   "new_price": 18190.0,
-   "change_pct": 47.73
-  },
-  {
-   "title": "Crema Dental Colgate Total Carbón Prevención Activa150ml",
-   "store_id": "jumbo",
-   "category": "cuidado-personal",
-   "prev_date": "2026-12-27",
-   "change_date": "2026-12-28",
-   "prev_price": 17003.0,
-   "new_price": 24790.0,
-   "change_pct": 45.8
-  },
-  {
-   "title": "Crema Dental Niños Colgate Tandy Fresantástico x50g",
-   "store_id": "jumbo",
-   "category": "cuidado-personal",
-   "prev_date": "2026-12-27",
-   "change_date": "2026-12-28",
-   "prev_price": 4543.0,
-   "new_price": 6590.0,
-   "change_pct": 45.06
-  },
-  {
-   "title": "Bebida Energizante Red Bull sin Azúcar 250 Ml X4 Unds",
-   "store_id": "olimpica",
-   "category": "bebidas",
-   "prev_date": "2026-12-27",
-   "change_date": "2026-12-28",
-   "prev_price": 21973.0,
-   "new_price": 31390.0,
-   "change_pct": 42.86
-  },
-  {
-   "title": "Cereal Marshmallows Fruity Pebbles Post 311gr",
-   "store_id": "jumbo",
-   "category": "despensa",
-   "prev_date": "2026-12-27",
-   "change_date": "2026-12-28",
-   "prev_price": 24003.0,
-   "new_price": 34290.0,
-   "change_pct": 42.86
-  },
-  {
-   "title": "Crema Dental Colgate Triple Accion 150ml x3",
-   "store_id": "jumbo",
-   "category": "cuidado-personal",
-   "prev_date": "2026-12-27",
-   "change_date": "2026-12-28",
-   "prev_price": 23947.0,
-   "new_price": 34210.0,
-   "change_pct": 42.86
-  },
-  {
-   "title": "Crema Dental Colgate Triple Acción Xtra Blancura x150ml",
-   "store_id": "jumbo",
-   "category": "cuidado-personal",
-   "prev_date": "2026-12-27",
-   "change_date": "2026-12-28",
-   "prev_price": 8330.0,
-   "new_price": 11900.0,
-   "change_pct": 42.86
-  },
-  {
-   "title": "Crema Dental Colgate Total Whitening 3x75ml",
-   "store_id": "jumbo",
-   "category": "cuidado-personal",
-   "prev_date": "2026-12-27",
-   "change_date": "2026-12-28",
-   "prev_price": 25340.0,
-   "new_price": 36200.0,
-   "change_pct": 42.86
-  },
-  {
-   "title": "Bebida Energizante Red Bull sin Azúcar 250 Ml X4 Unds",
-   "store_id": "olimpica",
-   "category": "bebidas",
-   "prev_date": "2026-12-27",
-   "change_date": "2026-12-28",
-   "prev_price": 21973.0,
-   "new_price": 31390.0,
-   "change_pct": 42.86
-  },
-  {
-   "title": "PASABOCA LA ESPECIAL MANTEQUILLA 32G",
-   "store_id": "olimpica",
    "category": "lacteos",
    "prev_date": "2026-12-27",
-   "change_date": "2026-12-28",
-   "prev_price": 2674.0,
-   "new_price": 3820.0,
-   "change_pct": 42.86
+   "change_date": "2026-12-29",
+   "prev_price": 10890.0,
+   "new_price": 15900.0,
+   "change_pct": 46.01
   },
   {
-   "title": "Crema Dental Colgate Triple Accion 75ml x3 Unidades",
+   "title": "Cereal Flips lonchera chocolate x168g",
    "store_id": "jumbo",
-   "category": "cuidado-personal",
-   "prev_date": "2026-12-27",
-   "change_date": "2026-12-28",
-   "prev_price": 12523.0,
-   "new_price": 17890.0,
-   "change_pct": 42.86
-  },
-  {
-   "title": "Crema Dental Blanqueadora Colgate Luminous White Café x75ml",
-   "store_id": "jumbo",
-   "category": "cuidado-personal",
-   "prev_date": "2026-12-27",
-   "change_date": "2026-12-28",
-   "prev_price": 17423.0,
-   "new_price": 24890.0,
-   "change_pct": 42.86
-  },
-  {
-   "title": "PBCAS CHIPS EKII LENTEJA NAPOLITANO 150G",
-   "store_id": "olimpica",
    "category": "despensa",
    "prev_date": "2026-12-27",
-   "change_date": "2026-12-28",
-   "prev_price": 13370.0,
-   "new_price": 19100.0,
+   "change_date": "2026-12-29",
+   "prev_price": 10283.0,
+   "new_price": 14690.0,
    "change_pct": 42.86
+  },
+  {
+   "title": "Desinfectante Lysol Toallitas Citrus 35 unid.",
+   "store_id": "olimpica",
+   "category": "aseo-hogar",
+   "prev_date": "2026-12-28",
+   "change_date": "2026-12-29",
+   "prev_price": 21450.0,
+   "new_price": 12870.0,
+   "change_pct": -40.0
+  },
+  {
+   "title": "Incauca Life Sobres 2,5 G Display X100 Unds",
+   "store_id": "olimpica",
+   "category": "despensa",
+   "prev_date": "2026-12-28",
+   "change_date": "2026-12-29",
+   "prev_price": 4250.0,
+   "new_price": 2550.0,
+   "change_pct": -40.0
+  },
+  {
+   "title": "JUGO DE MANDARINA GIRALDA 1L",
+   "store_id": "olimpica",
+   "category": "despensa",
+   "prev_date": "2026-12-28",
+   "change_date": "2026-12-29",
+   "prev_price": 10980.0,
+   "new_price": 6765.0,
+   "change_pct": -38.39
+  },
+  {
+   "title": "Pan blanco Bimbo (350g)",
+   "store_id": "olimpica",
+   "category": "despensa",
+   "prev_date": "2026-12-28",
+   "change_date": "2026-12-29",
+   "prev_price": 3967.0,
+   "new_price": 5290.0,
+   "change_pct": 33.35
+  },
+  {
+   "title": "Detergente Líquido Ariel Limpieza Profunda 1.8L",
+   "store_id": "jumbo",
+   "category": "aseo-hogar",
+   "prev_date": "2026-12-25",
+   "change_date": "2026-12-29",
+   "prev_price": 33217.0,
+   "new_price": 44290.0,
+   "change_pct": 33.34
+  },
+  {
+   "title": "Detergente maxima ropa liquido x2000ml",
+   "store_id": "jumbo",
+   "category": "aseo-hogar",
+   "prev_date": "2026-12-25",
+   "change_date": "2026-12-29",
+   "prev_price": 7642.0,
+   "new_price": 10190.0,
+   "change_pct": 33.34
+  },
+  {
+   "title": "Pan blanco Bimbo (600g)",
+   "store_id": "olimpica",
+   "category": "despensa",
+   "prev_date": "2026-12-28",
+   "change_date": "2026-12-29",
+   "prev_price": 5917.0,
+   "new_price": 7890.0,
+   "change_pct": 33.34
+  },
+  {
+   "title": "Detergente maxima floral polvo x2200g",
+   "store_id": "jumbo",
+   "category": "aseo-hogar",
+   "prev_date": "2026-12-27",
+   "change_date": "2026-12-29",
+   "prev_price": 8992.0,
+   "new_price": 11990.0,
+   "change_pct": 33.34
+  },
+  {
+   "title": "Shampoo Dove Reconstrucción + Aminoácido 650ml",
+   "store_id": "jumbo",
+   "category": "cuidado-personal",
+   "prev_date": "2026-12-27",
+   "change_date": "2026-12-29",
+   "prev_price": 29227.0,
+   "new_price": 38970.0,
+   "change_pct": 33.34
+  },
+  {
+   "title": "Detergente ak1 floral polvo x3900g",
+   "store_id": "jumbo",
+   "category": "aseo-hogar",
+   "prev_date": "2026-12-27",
+   "change_date": "2026-12-29",
+   "prev_price": 27862.0,
+   "new_price": 37150.0,
+   "change_pct": 33.34
+  },
+  {
+   "title": "Shampoo Savital multivitaminas sabila x510ml",
+   "store_id": "jumbo",
+   "category": "cuidado-personal",
+   "prev_date": "2026-12-27",
+   "change_date": "2026-12-29",
+   "prev_price": 12787.0,
+   "new_price": 17050.0,
+   "change_pct": 33.34
+  },
+  {
+   "title": "Tostada Mantequilla Bimbo (300g)",
+   "store_id": "olimpica",
+   "category": "lacteos",
+   "prev_date": "2026-12-28",
+   "change_date": "2026-12-29",
+   "prev_price": 6892.0,
+   "new_price": 9190.0,
+   "change_pct": 33.34
+  },
+  {
+   "title": "Desodorante Hombre Speed Stick Clínico 47g",
+   "store_id": "jumbo",
+   "category": "cuidado-personal",
+   "prev_date": "2026-12-27",
+   "change_date": "2026-12-29",
+   "prev_price": 12742.0,
+   "new_price": 16990.0,
+   "change_pct": 33.34
+  },
+  {
+   "title": "Shampoo Savital Ácido Hiarulónico x510ml",
+   "store_id": "jumbo",
+   "category": "cuidado-personal",
+   "prev_date": "2026-12-27",
+   "change_date": "2026-12-29",
+   "prev_price": 13012.0,
+   "new_price": 17350.0,
+   "change_pct": 33.34
+  },
+  {
+   "title": "Detergente Dersa Polvo Multiusos x20kg",
+   "store_id": "jumbo",
+   "category": "aseo-hogar",
+   "prev_date": "2026-12-25",
+   "change_date": "2026-12-29",
+   "prev_price": 163792.0,
+   "new_price": 218390.0,
+   "change_pct": 33.33
+  },
+  {
+   "title": "Steak De Atún Importado Skin Ancla Y Viento x350g",
+   "store_id": "jumbo",
+   "category": "despensa",
+   "prev_date": "2026-12-19",
+   "change_date": "2026-12-29",
+   "prev_price": 99825.0,
+   "new_price": 133100.0,
+   "change_pct": 33.33
+  },
+  {
+   "title": "Detergente Dersa líquido manzana x4000ml",
+   "store_id": "jumbo",
+   "category": "aseo-hogar",
+   "prev_date": "2026-12-25",
+   "change_date": "2026-12-29",
+   "prev_price": 41400.0,
+   "new_price": 55200.0,
+   "change_pct": 33.33
+  },
+  {
+   "title": "Bebida Energizante Red Bull sin Azúcar 250 Ml",
+   "store_id": "olimpica",
+   "category": "bebidas",
+   "prev_date": "2026-12-28",
+   "change_date": "2026-12-29",
+   "prev_price": 8200.0,
+   "new_price": 5740.0,
+   "change_pct": -30.0
+  },
+  {
+   "title": "Bebida Energizante Red Bull sin Azúcar 250 Ml X4 Unds",
+   "store_id": "olimpica",
+   "category": "bebidas",
+   "prev_date": "2026-12-28",
+   "change_date": "2026-12-29",
+   "prev_price": 31390.0,
+   "new_price": 21973.0,
+   "change_pct": -30.0
+  },
+  {
+   "title": "Detergente Liquido Velrosita 1300 Ml",
+   "store_id": "olimpica",
+   "category": "moda",
+   "prev_date": "2026-12-28",
+   "change_date": "2026-12-29",
+   "prev_price": 25490.0,
+   "new_price": 17843.0,
+   "change_pct": -30.0
   },
   {
    "title": "GASEOSA QUATRO NR 400 ML",
    "store_id": "olimpica",
    "category": "bebidas",
-   "prev_date": "2026-12-27",
-   "change_date": "2026-12-28",
-   "prev_price": 1960.0,
-   "new_price": 2800.0,
-   "change_pct": 42.86
+   "prev_date": "2026-12-28",
+   "change_date": "2026-12-29",
+   "prev_price": 2800.0,
+   "new_price": 1960.0,
+   "change_pct": -30.0
   },
   {
-   "title": "Crema Dental Blanqueadora Colgate Luminous White Carbon 75ml",
-   "store_id": "jumbo",
-   "category": "cuidado-personal",
-   "prev_date": "2026-12-27",
-   "change_date": "2026-12-28",
-   "prev_price": 13363.0,
-   "new_price": 19090.0,
-   "change_pct": 42.86
-  },
-  {
-   "title": "PBOCAS CHIPS EKII LENTEJA ARROZ/MAÍZ 80G",
-   "store_id": "olimpica",
-   "category": "despensa",
-   "prev_date": "2026-12-27",
-   "change_date": "2026-12-28",
-   "prev_price": 5810.0,
-   "new_price": 8300.0,
-   "change_pct": 42.86
-  },
-  {
-   "title": "Cereal Flips chocolate x320g",
-   "store_id": "jumbo",
-   "category": "despensa",
-   "prev_date": "2026-12-27",
-   "change_date": "2026-12-28",
-   "prev_price": 13503.0,
-   "new_price": 19290.0,
-   "change_pct": 42.86
-  },
-  {
-   "title": "Torta María Luisa Sin Azúcar",
-   "store_id": "jumbo",
-   "category": "despensa",
-   "prev_date": "2026-12-27",
-   "change_date": "2026-12-28",
-   "prev_price": 70000.0,
-   "new_price": 100000.0,
-   "change_pct": 42.86
-  },
-  {
-   "title": "Crema Dental Colgate Max Fresh Cool Mint 2x80mL",
-   "store_id": "jumbo",
-   "category": "cuidado-personal",
-   "prev_date": "2026-12-27",
-   "change_date": "2026-12-28",
-   "prev_price": 12593.0,
-   "new_price": 17990.0,
-   "change_pct": 42.86
-  },
-  {
-   "title": "Crema Dental Sensibilidad Colgate Sensitive Blanqueadora 73ml",
-   "store_id": "jumbo",
-   "category": "cuidado-personal",
-   "prev_date": "2026-12-27",
-   "change_date": "2026-12-28",
-   "prev_price": 15939.0,
-   "new_price": 22770.0,
-   "change_pct": 42.86
-  },
-  {
-   "title": "Cereal Flips Choco Avellanas 400g",
-   "store_id": "jumbo",
-   "category": "despensa",
-   "prev_date": "2026-12-27",
-   "change_date": "2026-12-28",
-   "prev_price": 15953.0,
-   "new_price": 22790.0,
-   "change_pct": 42.86
-  },
-  {
-   "title": "GASEOSA SPRITE 1.5 L",
+   "title": "Bebida Energizante Red Bull Cafeína 250 Ml",
    "store_id": "olimpica",
    "category": "bebidas",
-   "prev_date": "2026-12-27",
-   "change_date": "2026-12-28",
-   "prev_price": 3710.0,
-   "new_price": 5300.0,
-   "change_pct": 42.86
+   "prev_date": "2026-12-28",
+   "change_date": "2026-12-29",
+   "prev_price": 8600.0,
+   "new_price": 6020.0,
+   "change_pct": -30.0
   },
   {
-   "title": "Cereal Carolina hojuelas natural x800g",
-   "store_id": "jumbo",
-   "category": "despensa",
-   "prev_date": "2026-12-27",
-   "change_date": "2026-12-28",
-   "prev_price": 8883.0,
-   "new_price": 12690.0,
-   "change_pct": 42.86
+   "title": "Bebida Energizante Red Bull sin Azúcar 250 Ml",
+   "store_id": "olimpica",
+   "category": "bebidas",
+   "prev_date": "2026-12-28",
+   "change_date": "2026-12-29",
+   "prev_price": 8200.0,
+   "new_price": 5740.0,
+   "change_pct": -30.0
   },
   {
-   "title": "Crema Dental Niños Colgate My First sin Flúor 50g",
-   "store_id": "jumbo",
+   "title": "Bebida Energizante Red Bull Cafeína 250 Ml",
+   "store_id": "olimpica",
+   "category": "bebidas",
+   "prev_date": "2026-12-28",
+   "change_date": "2026-12-29",
+   "prev_price": 8600.0,
+   "new_price": 6020.0,
+   "change_pct": -30.0
+  },
+  {
+   "title": "AGUA MICEL NIVEA AGUA ROSAS BIFAS 400ML",
+   "store_id": "olimpica",
    "category": "cuidado-personal",
-   "prev_date": "2026-12-27",
-   "change_date": "2026-12-28",
-   "prev_price": 20433.0,
-   "new_price": 29190.0,
-   "change_pct": 42.86
+   "prev_date": "2026-12-28",
+   "change_date": "2026-12-29",
+   "prev_price": 37150.0,
+   "new_price": 26005.0,
+   "change_pct": -30.0
+  },
+  {
+   "title": "Bebida Energizante Red Bull sin Azúcar 250 Ml",
+   "store_id": "olimpica",
+   "category": "bebidas",
+   "prev_date": "2026-12-28",
+   "change_date": "2026-12-29",
+   "prev_price": 8200.0,
+   "new_price": 5740.0,
+   "change_pct": -30.0
+  },
+  {
+   "title": "Bebida Energizante Red Bull sin Azúcar 250 Ml",
+   "store_id": "olimpica",
+   "category": "bebidas",
+   "prev_date": "2026-12-28",
+   "change_date": "2026-12-29",
+   "prev_price": 8400.0,
+   "new_price": 5880.0,
+   "change_pct": -30.0
+  },
+  {
+   "title": "Suavizante Dersa Primavera 1500 Ml",
+   "store_id": "olimpica",
+   "category": "moda",
+   "prev_date": "2026-12-28",
+   "change_date": "2026-12-29",
+   "prev_price": 14900.0,
+   "new_price": 10430.0,
+   "change_pct": -30.0
+  },
+  {
+   "title": "ATUN BARY LOMO AGUA 160g",
+   "store_id": "olimpica",
+   "category": "despensa",
+   "prev_date": "2026-12-28",
+   "change_date": "2026-12-29",
+   "prev_price": 7090.0,
+   "new_price": 4963.0,
+   "change_pct": -30.0
+  },
+  {
+   "title": "Bebida Energizante Red Bull Cafeína 250 Ml",
+   "store_id": "olimpica",
+   "category": "bebidas",
+   "prev_date": "2026-12-28",
+   "change_date": "2026-12-29",
+   "prev_price": 8600.0,
+   "new_price": 6020.0,
+   "change_pct": -30.0
   },
   {
    "title": "Bebida Energizante Red Bull sin Azúcar 250 Ml X4 Unds",
    "store_id": "olimpica",
    "category": "bebidas",
-   "prev_date": "2026-12-27",
-   "change_date": "2026-12-28",
-   "prev_price": 21973.0,
-   "new_price": 31390.0,
-   "change_pct": 42.86
+   "prev_date": "2026-12-28",
+   "change_date": "2026-12-29",
+   "prev_price": 31390.0,
+   "new_price": 21973.0,
+   "change_pct": -30.0
   },
   {
-   "title": "PBOCA EKII LENTEJA TOMA PAPRIKA DULC 80G",
+   "title": "Jabón Asepxia Exfoliante 100 G",
    "store_id": "olimpica",
-   "category": "despensa",
-   "prev_date": "2026-12-27",
-   "change_date": "2026-12-28",
-   "prev_price": 5950.0,
-   "new_price": 8500.0,
-   "change_pct": 42.86
+   "category": "cuidado-personal",
+   "prev_date": "2026-12-28",
+   "change_date": "2026-12-29",
+   "prev_price": 16400.0,
+   "new_price": 11480.0,
+   "change_pct": -30.0
+  },
+  {
+   "title": "Desodorante Dove Roll On Original",
+   "store_id": "olimpica",
+   "category": "cuidado-personal",
+   "prev_date": "2026-12-28",
+   "change_date": "2026-12-29",
+   "prev_price": 17200.0,
+   "new_price": 12040.0,
+   "change_pct": -30.0
+  },
+  {
+   "title": "DESINF TERGO CLORO GEL 500 ML",
+   "store_id": "olimpica",
+   "category": "aseo-hogar",
+   "prev_date": "2026-12-28",
+   "change_date": "2026-12-29",
+   "prev_price": 8950.0,
+   "new_price": 6265.0,
+   "change_pct": -30.0
+  },
+  {
+   "title": "Bebida Energizante Red Bull sin Azúcar 250 Ml",
+   "store_id": "olimpica",
+   "category": "bebidas",
+   "prev_date": "2026-12-28",
+   "change_date": "2026-12-29",
+   "prev_price": 8200.0,
+   "new_price": 5740.0,
+   "change_pct": -30.0
+  },
+  {
+   "title": "Bebida Energizante Red Bull sin Azúcar 250 Ml X4 Unds",
+   "store_id": "olimpica",
+   "category": "bebidas",
+   "prev_date": "2026-12-28",
+   "change_date": "2026-12-29",
+   "prev_price": 31390.0,
+   "new_price": 21973.0,
+   "change_pct": -30.0
+  },
+  {
+   "title": "Agua Micelar Garnier Agua de Rosas 400 Ml",
+   "store_id": "olimpica",
+   "category": "cuidado-personal",
+   "prev_date": "2026-12-28",
+   "change_date": "2026-12-29",
+   "prev_price": 37700.0,
+   "new_price": 26390.0,
+   "change_pct": -30.0
   },
   {
    "title": "Gaseosa Sprite Original 400 Ml",
    "store_id": "olimpica",
    "category": "bebidas",
-   "prev_date": "2026-12-27",
-   "change_date": "2026-12-28",
-   "prev_price": 1995.0,
-   "new_price": 2850.0,
-   "change_pct": 42.86
+   "prev_date": "2026-12-28",
+   "change_date": "2026-12-29",
+   "prev_price": 2850.0,
+   "new_price": 1995.0,
+   "change_pct": -30.0
   },
   {
-   "title": "Crema Dental Colgate Total Whitening 150ml",
-   "store_id": "jumbo",
-   "category": "cuidado-personal",
-   "prev_date": "2026-12-27",
-   "change_date": "2026-12-28",
-   "prev_price": 17906.0,
-   "new_price": 25580.0,
-   "change_pct": 42.86
-  },
-  {
-   "title": "Cereal Flips dulce leche x320g",
-   "store_id": "jumbo",
-   "category": "despensa",
-   "prev_date": "2026-12-24",
-   "change_date": "2026-12-28",
-   "prev_price": 13503.0,
-   "new_price": 19290.0,
-   "change_pct": 42.86
-  },
-  {
-   "title": "Crema Dental Niños Colgate Agnes & Fluffy 60g",
-   "store_id": "jumbo",
-   "category": "cuidado-personal",
-   "prev_date": "2026-12-27",
-   "change_date": "2026-12-28",
-   "prev_price": 5943.0,
-   "new_price": 8490.0,
-   "change_pct": 42.86
-  },
-  {
-   "title": "Ponqué Doble De Chocolate",
-   "store_id": "jumbo",
-   "category": "despensa",
-   "prev_date": "2026-12-27",
-   "change_date": "2026-12-28",
-   "prev_price": 48293.0,
-   "new_price": 68990.0,
-   "change_pct": 42.86
-  },
-  {
-   "title": "Crema Dental Colgate Doble Frescura 100 ml",
-   "store_id": "jumbo",
-   "category": "cuidado-personal",
-   "prev_date": "2026-12-27",
-   "change_date": "2026-12-28",
-   "prev_price": 4263.0,
-   "new_price": 6090.0,
-   "change_pct": 42.86
-  },
-  {
-   "title": "Crema Dental Colgate Natural Extracts Bicarbonato y Menta 90g",
-   "store_id": "jumbo",
-   "category": "cuidado-personal",
-   "prev_date": "2026-12-27",
-   "change_date": "2026-12-28",
-   "prev_price": 8393.0,
-   "new_price": 11990.0,
-   "change_pct": 42.86
-  },
-  {
-   "title": "Crema Dental Niños Colgate Liga de la Justicia 75 ml",
-   "store_id": "jumbo",
-   "category": "cuidado-personal",
-   "prev_date": "2026-12-27",
-   "change_date": "2026-12-28",
-   "prev_price": 9233.0,
-   "new_price": 13190.0,
-   "change_pct": 42.86
-  },
-  {
-   "title": "LECHE COCO SELECTO 400ML",
-   "store_id": "olimpica",
-   "category": "despensa",
-   "prev_date": "2026-12-27",
-   "change_date": "2026-12-28",
-   "prev_price": 11200.0,
-   "new_price": 16000.0,
-   "change_pct": 42.86
-  },
-  {
-   "title": "Agua Más 4 Lt",
+   "title": "Bebida Energizante Red Bull Cafeína 250 Ml",
    "store_id": "olimpica",
    "category": "bebidas",
-   "prev_date": "2026-12-27",
-   "change_date": "2026-12-28",
-   "prev_price": 2093.0,
-   "new_price": 2990.0,
-   "change_pct": 42.86
+   "prev_date": "2026-12-28",
+   "change_date": "2026-12-29",
+   "prev_price": 8600.0,
+   "new_price": 6020.0,
+   "change_pct": -30.0
   },
   {
-   "title": "Crema Dental Colgate Total Carbón Prevención Activa 75ml",
-   "store_id": "jumbo",
-   "category": "cuidado-personal",
-   "prev_date": "2026-12-27",
-   "change_date": "2026-12-28",
-   "prev_price": 9373.0,
-   "new_price": 13390.0,
-   "change_pct": 42.86
+   "title": "Toallitas Desmaquillantes Neutrogena X25 Und",
+   "store_id": "olimpica",
+   "category": "belleza",
+   "prev_date": "2026-12-28",
+   "change_date": "2026-12-29",
+   "prev_price": 52700.0,
+   "new_price": 36890.0,
+   "change_pct": -30.0
   },
   {
-   "title": "Torta tres leches chocolate",
-   "store_id": "jumbo",
+   "title": "Bebida Energizante Red Bull Cafeína 250 Ml",
+   "store_id": "olimpica",
+   "category": "bebidas",
+   "prev_date": "2026-12-28",
+   "change_date": "2026-12-29",
+   "prev_price": 8600.0,
+   "new_price": 6020.0,
+   "change_pct": -30.0
+  },
+  {
+   "title": "Desmanchador Blancox Ropa Color Sin Cloro 2000 Ml + Gratis 1000 Ml",
+   "store_id": "olimpica",
+   "category": "moda",
+   "prev_date": "2026-12-28",
+   "change_date": "2026-12-29",
+   "prev_price": 23550.0,
+   "new_price": 16485.0,
+   "change_pct": -30.0
+  },
+  {
+   "title": "ATUN BARY LOMO AGUA 160gr",
+   "store_id": "olimpica",
    "category": "despensa",
-   "prev_date": "2026-12-27",
-   "change_date": "2026-12-28",
-   "prev_price": 70000.0,
-   "new_price": 100000.0,
-   "change_pct": 42.86
+   "prev_date": "2026-12-28",
+   "change_date": "2026-12-29",
+   "prev_price": 7290.0,
+   "new_price": 5103.0,
+   "change_pct": -30.0
   },
   {
-   "title": "Cereal Carolina arroz achocolatado x1000g",
-   "store_id": "jumbo",
-   "category": "despensa",
-   "prev_date": "2026-12-27",
-   "change_date": "2026-12-28",
-   "prev_price": 13993.0,
-   "new_price": 19990.0,
-   "change_pct": 42.86
+   "title": "Bebida Energizante Red Bull Cafeína 250 Ml",
+   "store_id": "olimpica",
+   "category": "bebidas",
+   "prev_date": "2026-12-28",
+   "change_date": "2026-12-29",
+   "prev_price": 8600.0,
+   "new_price": 6020.0,
+   "change_pct": -30.0
   },
   {
-   "title": "Crema Dental Sensibilidad Colgate Sensitive Pro Alivio Inmediato Original 60g",
-   "store_id": "jumbo",
-   "category": "cuidado-personal",
-   "prev_date": "2026-12-26",
-   "change_date": "2026-12-28",
-   "prev_price": 10843.0,
-   "new_price": 15490.0,
-   "change_pct": 42.86
-  },
-  {
-   "title": "Crema Dental Colgate Total Encías Prevención Activa 3x75ml",
-   "store_id": "jumbo",
-   "category": "cuidado-personal",
-   "prev_date": "2026-12-27",
-   "change_date": "2026-12-28",
-   "prev_price": 25340.0,
-   "new_price": 36200.0,
-   "change_pct": 42.86
-  },
-  {
-   "title": "Crema Dental Colgate Total Whitening 75ml",
-   "store_id": "jumbo",
-   "category": "cuidado-personal",
-   "prev_date": "2026-12-27",
-   "change_date": "2026-12-28",
-   "prev_price": 9912.0,
-   "new_price": 14160.0,
-   "change_pct": 42.86
-  },
-  {
-   "title": "Crema Dental Colgate Total Original Mint Prevención Activa 150ml",
-   "store_id": "jumbo",
-   "category": "cuidado-personal",
-   "prev_date": "2026-12-27",
-   "change_date": "2026-12-28",
-   "prev_price": 16380.0,
-   "new_price": 23400.0,
-   "change_pct": 42.86
-  },
-  {
-   "title": "Cereal Carolina arroz achocolatado x500g",
-   "store_id": "jumbo",
-   "category": "despensa",
-   "prev_date": "2026-12-27",
-   "change_date": "2026-12-28",
-   "prev_price": 8043.0,
-   "new_price": 11490.0,
-   "change_pct": 42.86
-  },
-  {
-   "title": "Cereal Flips choco avellanas x320g",
-   "store_id": "jumbo",
-   "category": "despensa",
-   "prev_date": "2026-12-27",
-   "change_date": "2026-12-28",
-   "prev_price": 15953.0,
-   "new_price": 22790.0,
-   "change_pct": 42.86
-  },
-  {
-   "title": "Cereal Carolina Bolichoco x500grs",
-   "store_id": "jumbo",
-   "category": "despensa",
-   "prev_date": "2026-12-27",
-   "change_date": "2026-12-28",
-   "prev_price": 7273.0,
-   "new_price": 10390.0,
-   "change_pct": 42.86
-  },
-  {
-   "title": "Crema Dental Colgate Total Carbón Prevención Activa x3 75ml",
-   "store_id": "jumbo",
-   "category": "cuidado-personal",
-   "prev_date": "2026-12-27",
-   "change_date": "2026-12-28",
-   "prev_price": 25333.0,
-   "new_price": 36190.0,
-   "change_pct": 42.86
+   "title": "AGUA SABORIZADA LIMONATA H2OH 600ML PET",
+   "store_id": "olimpica",
+   "category": "bebidas",
+   "prev_date": "2026-12-28",
+   "change_date": "2026-12-29",
+   "prev_price": 3100.0,
+   "new_price": 2170.0,
+   "change_pct": -30.0
   },
   {
    "title": "Bebida Energizante Red Bull sin Azúcar 250 Ml X4 Unds",
    "store_id": "olimpica",
    "category": "bebidas",
-   "prev_date": "2026-12-27",
-   "change_date": "2026-12-28",
-   "prev_price": 21973.0,
-   "new_price": 31390.0,
-   "change_pct": 42.86
+   "prev_date": "2026-12-28",
+   "change_date": "2026-12-29",
+   "prev_price": 31390.0,
+   "new_price": 21973.0,
+   "change_pct": -30.0
   },
   {
-   "title": "Crema Dental Blanqueadora Colgate Luminous White Brilliant 125ml",
-   "store_id": "jumbo",
-   "category": "cuidado-personal",
-   "prev_date": "2026-12-27",
-   "change_date": "2026-12-28",
-   "prev_price": 19040.0,
-   "new_price": 27200.0,
-   "change_pct": 42.86
+   "title": "GASEOSA SPRITE 1.5 L",
+   "store_id": "olimpica",
+   "category": "bebidas",
+   "prev_date": "2026-12-28",
+   "change_date": "2026-12-29",
+   "prev_price": 5300.0,
+   "new_price": 3710.0,
+   "change_pct": -30.0
+  },
+  {
+   "title": "JABON SUPREMO QUITAMANCHAS 100G",
+   "store_id": "olimpica",
+   "category": "moda",
+   "prev_date": "2026-12-28",
+   "change_date": "2026-12-29",
+   "prev_price": 6750.0,
+   "new_price": 4725.0,
+   "change_pct": -30.0
   }
  ],
  "best_day": [
@@ -13324,7 +13512,7 @@
    "store_id": "jumbo",
    "category": "aseo-hogar",
    "day_name": "miércoles",
-   "avg_vs_mean_pct": -6.664,
+   "avg_vs_mean_pct": -6.795,
    "days_sampled": 10,
    "is_reliable": true
   },
@@ -13332,7 +13520,7 @@
    "store_id": "jumbo",
    "category": "bebe",
    "day_name": "sábado",
-   "avg_vs_mean_pct": -1.814,
+   "avg_vs_mean_pct": -1.843,
    "days_sampled": 10,
    "is_reliable": true
   },
@@ -13340,7 +13528,7 @@
    "store_id": "jumbo",
    "category": "bebidas",
    "day_name": "jueves",
-   "avg_vs_mean_pct": -0.436,
+   "avg_vs_mean_pct": -0.478,
    "days_sampled": 9,
    "is_reliable": true
   },
@@ -13348,7 +13536,7 @@
    "store_id": "jumbo",
    "category": "belleza",
    "day_name": "sábado",
-   "avg_vs_mean_pct": -3.846,
+   "avg_vs_mean_pct": -3.924,
    "days_sampled": 10,
    "is_reliable": true
   },
@@ -13356,7 +13544,7 @@
    "store_id": "jumbo",
    "category": "cuidado-personal",
    "day_name": "sábado",
-   "avg_vs_mean_pct": -2.032,
+   "avg_vs_mean_pct": -2.106,
    "days_sampled": 10,
    "is_reliable": true
   },
@@ -13364,15 +13552,15 @@
    "store_id": "jumbo",
    "category": "despensa",
    "day_name": "sábado",
-   "avg_vs_mean_pct": -1.208,
+   "avg_vs_mean_pct": -1.217,
    "days_sampled": 10,
    "is_reliable": true
   },
   {
    "store_id": "jumbo",
    "category": "electrohogar",
-   "day_name": "martes",
-   "avg_vs_mean_pct": -5.238,
+   "day_name": "domingo",
+   "avg_vs_mean_pct": -4.924,
    "days_sampled": 9,
    "is_reliable": true
   },
@@ -13380,7 +13568,7 @@
    "store_id": "jumbo",
    "category": "hogar",
    "day_name": "viernes",
-   "avg_vs_mean_pct": -1.685,
+   "avg_vs_mean_pct": -1.683,
    "days_sampled": 9,
    "is_reliable": true
   },
@@ -13388,7 +13576,7 @@
    "store_id": "jumbo",
    "category": "lacteos",
    "day_name": "viernes",
-   "avg_vs_mean_pct": -0.513,
+   "avg_vs_mean_pct": -0.557,
    "days_sampled": 9,
    "is_reliable": true
   },
@@ -13396,7 +13584,7 @@
    "store_id": "jumbo",
    "category": "mascotas",
    "day_name": "domingo",
-   "avg_vs_mean_pct": -2.907,
+   "avg_vs_mean_pct": -2.812,
    "days_sampled": 10,
    "is_reliable": true
   },
@@ -13404,7 +13592,7 @@
    "store_id": "jumbo",
    "category": "moda",
    "day_name": "miércoles",
-   "avg_vs_mean_pct": -7.773,
+   "avg_vs_mean_pct": -7.986,
    "days_sampled": 10,
    "is_reliable": true
   },
@@ -13412,7 +13600,7 @@
    "store_id": "olimpica",
    "category": "aseo-hogar",
    "day_name": "miércoles",
-   "avg_vs_mean_pct": -2.278,
+   "avg_vs_mean_pct": -2.269,
    "days_sampled": 10,
    "is_reliable": true
   },
@@ -13420,7 +13608,7 @@
    "store_id": "olimpica",
    "category": "bebe",
    "day_name": "jueves",
-   "avg_vs_mean_pct": -4.304,
+   "avg_vs_mean_pct": -4.258,
    "days_sampled": 9,
    "is_reliable": true
   },
@@ -13428,39 +13616,39 @@
    "store_id": "olimpica",
    "category": "bebidas",
    "day_name": "martes",
-   "avg_vs_mean_pct": -1.759,
-   "days_sampled": 9,
+   "avg_vs_mean_pct": -2.262,
+   "days_sampled": 10,
    "is_reliable": true
   },
   {
    "store_id": "olimpica",
    "category": "belleza",
    "day_name": "martes",
-   "avg_vs_mean_pct": -2.956,
-   "days_sampled": 9,
+   "avg_vs_mean_pct": -2.737,
+   "days_sampled": 10,
    "is_reliable": true
   },
   {
    "store_id": "olimpica",
    "category": "cuidado-personal",
    "day_name": "martes",
-   "avg_vs_mean_pct": -5.11,
-   "days_sampled": 9,
+   "avg_vs_mean_pct": -5.174,
+   "days_sampled": 10,
    "is_reliable": true
   },
   {
    "store_id": "olimpica",
    "category": "despensa",
    "day_name": "martes",
-   "avg_vs_mean_pct": -3.031,
-   "days_sampled": 9,
+   "avg_vs_mean_pct": -3.239,
+   "days_sampled": 10,
    "is_reliable": true
   },
   {
    "store_id": "olimpica",
    "category": "electrohogar",
    "day_name": "domingo",
-   "avg_vs_mean_pct": -1.699,
+   "avg_vs_mean_pct": -1.435,
    "days_sampled": 10,
    "is_reliable": true
   },
@@ -13468,48 +13656,48 @@
    "store_id": "olimpica",
    "category": "hogar",
    "day_name": "martes",
-   "avg_vs_mean_pct": -0.368,
-   "days_sampled": 9,
+   "avg_vs_mean_pct": -0.351,
+   "days_sampled": 10,
    "is_reliable": true
   },
   {
    "store_id": "olimpica",
    "category": "lacteos",
    "day_name": "martes",
-   "avg_vs_mean_pct": -4.827,
-   "days_sampled": 9,
+   "avg_vs_mean_pct": -4.901,
+   "days_sampled": 10,
    "is_reliable": true
   },
   {
    "store_id": "olimpica",
    "category": "mascotas",
    "day_name": "martes",
-   "avg_vs_mean_pct": -8.883,
-   "days_sampled": 9,
+   "avg_vs_mean_pct": -9.496,
+   "days_sampled": 10,
    "is_reliable": true
   },
   {
    "store_id": "olimpica",
    "category": "moda",
    "day_name": "martes",
-   "avg_vs_mean_pct": -3.453,
-   "days_sampled": 9,
+   "avg_vs_mean_pct": -3.716,
+   "days_sampled": 10,
    "is_reliable": true
   }
  ],
  "summary": {
   "first_date": "2026-10-20",
-  "last_date": "2026-12-28",
-  "days": 66,
-  "offers": 2824,
-  "observations": 128201,
+  "last_date": "2026-12-29",
+  "days": 67,
+  "offers": 2847,
+  "observations": 130063,
   "stores": [
    "jumbo",
    "olimpica"
   ],
   "categories": 11,
-  "price_changes": 15874,
-  "generated_at": "2026-12-28T17:52:20-05:00",
+  "price_changes": 16090,
+  "generated_at": "2026-12-29T15:18:33-05:00",
   "source": "https://napa-api.onrender.com/api/search (solo ofertas source=live)"
  }
 }
